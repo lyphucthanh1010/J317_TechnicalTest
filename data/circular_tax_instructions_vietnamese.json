@@ -1,0 +1,144 @@
+{
+    "Thông tư hướng dẫn về đăng ký thuế": {
+        "Chương": {
+            "Chương 1": {
+                "Tên": "Quy định chung",
+                "Điều": {
+                    "Điều 1": {
+                        "Tên": "Phạm vi điều chỉnh",
+                        "Chi tiết": "Thông tư này quy định chi tiết về đối tượng đăng ký thuế trực tiếp với cơ quan thuế theo quy định tại Điểm b Khoản 1 Điều 30 Luật Quản lý thuế; cấu trúc mã số thuế; hồ sơ, thủ tục, mẫu biểu đăng ký thuế (bao gồm đăng ký thuế lần đầu; cấp Giấy chứng nhận đăng ký thuế, Thông báo mã số thuế; thông báo thay đổi thông tin đăng ký thuế; thông báo tạm ngừng hoạt động, kinh doanh; chấm dứt hiệu lực mã số thuế; khôi phục mã số thuế; đăng ký thuế đối với trường hợp tổ chức lại doanh nghiệp, tổ chức) theo quy định tại Điểm c Khoản 2 Điều 30, Điều 31, 34, 36, 37, 38, 39, 40 Luật Quản lý thuế."
+                    },
+                    "Điều 2": {
+                        "Tên": "Đối tượng áp dụng",
+                        "Chi tiết": "Đối tượng áp dụng quy định tại Thông tư này bao gồm: Người nộp thuế; cơ quan quản lý thuế; công chức quản lý thuế; cơ quan nhà nước, tổ chức, cá nhân khác có liên quan theo quy định tại Điều 2 Luật Quản lý thuế."
+                    },
+                    "Điều 3": {
+                        "Tên": "Giải thích từ ngữ",
+                        "Chi tiết": "Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:",
+                        "Khoản": {
+                            "Khoản 1": "Đơn vị chủ quản là người nộp thuế có đơn vị phụ thuộc.",
+                            "Khoản 2": "Đơn vị phụ thuộc của doanh nghiệp, hợp tác xã là chi nhánh, văn phòng đại diện của doanh nghiệp, hợp tác xã theo quy định của pháp luật về đăng ký doanh nghiệp, đăng ký hợp tác xã.",
+                            "Khoản 3": "Địa điểm kinh doanh của doanh nghiệp, hợp tác xã được thực hiện theo quy định của pháp luật về đăng ký doanh nghiệp, đăng ký hợp tác xã.",
+                            "Khoản 4": "Đơn vị phụ thuộc của tổ chức kinh tế, tổ chức khác là chi nhánh, văn phòng đại diện, nơi cụ thể khác tiến hành hoạt động, kinh doanh của tổ chức.",
+                            "Khoản 5": "Địa điểm kinh doanh của hộ kinh doanh, cá nhân kinh doanh là cửa hàng, cửa hiệu hoặc nơi cụ thể khác tiến hành hoạt động, kinh doanh của hộ kinh doanh, cá nhân kinh doanh",
+                            "Khoản 6": "Hợp đồng dầu khí là hợp đồng, hiệp định tìm kiếm thăm dò, phát triển mỏ và khai thác dầu khí theo quy định của Luật Dầu khí.",
+                            "Khoản 7": "Cơ quan chi trả thu nhập là tổ chức, cá nhân chi trả thu nhập từ tiền lương, tiền công đăng ký thuế cho người lao động và người phụ thuộc của người lao động.",
+                            "Khoản 8": "Hệ thống ứng dụng đăng ký thuế là một cấu phần của Hệ thống ứng dụng quản lý thuế tập trung do Tổng cục Thuế xây dựng, quản lý, sử dụng thống nhất trong toàn ngành thuế để thực hiện công tác quản lý thuế về đăng ký thuế.",
+                            "Khoản 9": "Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, đăng ký hợp tác xã là hệ thống thông tin nghiệp vụ chuyên môn về đăng ký doanh nghiệp, đăng ký hợp tác xã của cơ quan đăng ký kinh doanh, cơ quan đăng ký hợp tác xã theo quy định tại pháp luật về đăng ký doanh nghiệp, đăng ký hợp tác xã."
+                        }
+                    },
+                    "Điều 4": {
+                        "Tên": "Đối tượng đăng ký thuế",
+                        "Khoản": {
+                            "Khoản 1": {
+                                "Tên": "Đối tượng đăng ký thuế bao gồm:",
+                                "Điểm": {
+                                    "Điểm a": "Người nộp thuế thuộc đối tượng thực hiện đăng ký thuế thông qua cơ chế một cửa liên thông theo quy định tại Điểm a Khoản 1 Điều 30 Luật Quản lý thuế.",
+                                    "Điểm b": "Người nộp thuế thuộc đối tượng thực hiện đăng ký thuế trực tiếp với cơ quan thuế theo quy định tại Điểm b Khoản 1 Điều 30 Luật Quản lý thuế."
+                                }
+                            },
+                            "Khoản 2": {
+                                "Tên": "Người nộp thuế thuộc đối tượng thực hiện đăng ký thuế trực tiếp với cơ quan thuế, bao gồm:",
+                                "Điểm": {
+                                    "Điểm a": "Doanh nghiệp hoạt động trong các lĩnh vực bảo hiểm, kế toán, kiểm toán, luật sư, công chứng hoặc các lĩnh vực chuyên ngành khác không phải đăng ký doanh nghiệp qua cơ quan đăng ký kinh doanh theo quy định của pháp luật chuyên ngành (sau đây gọi là Tổ chức kinh tế).",
+                                    "Điểm b": "Đơn vị sự nghiệp, tổ chức kinh tế của lực lượng vũ trang, tổ chức kinh tế của các tổ chức chính trị, chính trị - xã hội, xã hội, xã hội - nghề nghiệp hoạt động kinh doanh theo quy định của pháp luật nhưng không phải đăng ký doanh nghiệp qua cơ quan đăng ký kinh doanh; tổ chức của các nước có chung đường biên giới đất liền với Việt Nam thực hiện hoạt động mua, bán, trao đổi hàng hóa tại chợ biên giới, chợ cửa khẩu, chợ trong khu kinh tế cửa khẩu; văn phòng đại diện của tổ chức nước ngoài tại Việt Nam; tổ hợp tác được thành lập và tổ chức hoạt động theo quy định của Bộ Luật Dân sự (sau đây gọi là Tổ chức kinh tế).",
+                                    "Điểm c": "Tổ chức được thành lập bởi cơ quan có thẩm quyền không có hoạt động sản xuất, kinh doanh nhưng phát sinh nghĩa vụ với ngân sách nhà nước (sau đây gọi là Tổ chức khác).",
+                                    "Điểm d": "Tổ chức, cá nhân nước ngoài và tổ chức ở Việt Nam sử dụng tiền viện trợ nhân đạo, viện trợ không hoàn lại của nước ngoài mua hàng hóa, dịch vụ có thuế giá trị gia tăng ở Việt Nam để viện trợ không hoàn lại, viện trợ nhân đạo; các cơ quan đại diện ngoại giao, cơ quan lãnh sự và cơ quan đại diện của tổ chức quốc tế tại Việt Nam thuộc đối tượng được hoàn thuế giá trị gia tăng đối với đối tượng hưởng ưu đãi miễn trừ ngoại giao; Chủ dự án ODA thuộc diện được hoàn thuế giá trị gia tăng, Văn phòng đại diện nhà tài trợ dự án ODA, tổ chức do phía nhà tài trợ nước ngoài chỉ định quản lý chương trình, dự án ODA không hoàn lại (sau đây gọi là Tổ chức khác).",
+                                    "Điểm đ": "Tổ chức nước ngoài không có tư cách pháp nhân tại Việt Nam, cá nhân nước ngoài hành nghề độc lập kinh doanh tại Việt Nam phù hợp với pháp luật Việt Nam có thu nhập phát sinh tại Việt Nam hoặc có phát sinh nghĩa vụ thuế tại Việt Nam (sau đây gọi là Nhà thầu nước ngoài, nhà thầu phụ nước ngoài).",
+                                    "Điểm e": "Nhà cung cấp ở nước ngoài không có cơ sở thường trú tại Việt Nam có hoạt động kinh doanh thương mại điện tử, kinh doanh dựa trên nền tảng số và các dịch vụ khác với tổ chức, cá nhân ở Việt Nam (sau đây gọi là Nhà cung cấp ở nước ngoài).",
+                                    "Điểm g": "Doanh nghiệp, hợp tác xã, tổ chức kinh tế, tổ chức khác và cá nhân có trách nhiệm khấu trừ và nộp thuế thay cho người nộp thuế khác phải kê khai và xác định nghĩa vụ thuế riêng so với nghĩa vụ của người nộp thuế theo quy định của pháp luật về quản lý thuế (trừ cơ quan chi trả thu nhập khi khấu trừ, nộp thay thuế thu nhập cá nhân); Ngân hàng thương mại, tổ chức cung ứng dịch vụ trung gian thanh toán hoặc tổ chức, cá nhân được nhà cung cấp ở nước ngoài ủy quyền có trách nhiệm kê khai, khấu trừ và nộp thuế thay cho nhà cung cấp ở nước ngoài (sau đây gọi là Tổ chức, cá nhân khấu trừ nộp thay). Tổ chức chi trả thu nhập khi khấu trừ, nộp thay thuế TNCN sử dụng mã số thuế đã cấp để khai, nộp thuế thu nhập cá nhân khấu trừ, nộp thay.",
+                                    "Điểm h": "Người điều hành, công ty điều hành chung, doanh nghiệp liên doanh, tổ chức được Chính phủ Việt Nam giao nhiệm vụ tiếp nhận phần được chia của Việt Nam thuộc các mỏ dầu khí tại vùng chồng lấn, nhà thầu, nhà đầu tư tham gia hợp đồng dầu khí, công ty mẹ - Tập đoàn Dầu khí Quốc gia Việt Nam đại diện nước chủ nhà nhận phần lãi được chia từ các hợp đồng dầu khí.",
+                                    "Điểm i": "Hộ gia đình, cá nhân có hoạt động sản xuất, kinh doanh hàng hóa, dịch vụ, bao gồm cả cá nhân của các nước có chung đường biên giới đất liền với Việt Nam thực hiện hoạt động mua, bán, trao đổi hàng hóa tại chợ biên giới, chợ cửa khẩu, chợ trong khu kinh tế cửa khẩu (sau đây gọi là Hộ kinh doanh, cá nhân kinh doanh).",
+                                    "Điểm k": "Cá nhân có thu nhập thuộc diện chịu thuế thu nhập cá nhân (trừ cá nhân kinh doanh).",
+                                    "Điểm l": "Cá nhân là người phụ thuộc theo quy định của pháp luật về thuế thu nhập cá nhân.",
+                                    "Điểm m": "Tổ chức, cá nhân được cơ quan thuế ủy nhiệm thu.",
+                                    "Điểm n": "Tổ chức, hộ gia đình và cá nhân khác có nghĩa vụ với ngân sách nhà nước."
+                                }
+                            }
+                        }
+                    },
+                    "Điều 5": {
+                        "Tên": "Cấu trúc mã số thuế",
+                        "Khoản": {
+                            "Khoản 1": {
+                                "Tên": "Cấu trúc mã số thuế",
+                                "Chi tiết": "N1N2 N3N4N5N6N7N8N9 N10 - N11N12N13 Trong đó: - Hai chữ số đầu N1N2 là số phân khoảng của mã số thuế. - Bảy chữ số N3N4N5N6N7N8N9 được quy định theo một cấu trúc xác định, tăng dần trong khoảng từ 0000001 đến 9999999. - Chữ số N10 là chữ số kiểm tra. - Ba chữ số N11N12N13 là các số thứ tự từ 001 đến 999. - Dấu gạch ngang (-) là ký tự để phân tách nhóm 10 chữ số đầu và nhóm 3 chữ số cuối."
+                            },
+                            "Khoản 2": "Mã số doanh nghiệp, mã số hợp tác xã, mã số đơn vị phụ thuộc của doanh nghiệp, hợp tác xã được cấp theo quy định của pháp luật về đăng ký doanh nghiệp, đăng ký hợp tác xã là mã số thuế.",
+                            "Khoản 3": {
+                                "Tên": "Phân loại cấu trúc mã số thuế",
+                                "Điểm": {
+                                    "Điểm a": "Mã số thuế 10 chữ số được sử dụng cho doanh nghiệp, hợp tác xã, tổ chức có tư cách pháp nhân hoặc tổ chức không có tư cách pháp nhân nhưng trực tiếp phát sinh nghĩa vụ thuế; đại diện hộ gia đình, hộ kinh doanh và cá nhân khác (sau đây gọi là đơn vị độc lập).",
+                                    "Điểm b": "Mã số thuế 13 chữ số và dấu gạch ngang (-) dùng để phân tách giữa 10 số đầu và 3 số cuối được sử dụng cho đơn vị phụ thuộc và các đối tượng khác.",
+                                    "Điểm c": "Người nộp thuế là tổ chức kinh tế, tổ chức khác theo quy định tại Điểm a, b, c, d, n Khoản 2 Điều 4 Thông tư này có đầy đủ tư cách pháp nhân hoặc không có tư cách pháp nhân nhưng trực tiếp phát sinh nghĩa vụ thuế và tự chịu trách nhiệm về toàn bộ nghĩa vụ thuế trước pháp luật được cấp mã số thuế 10 chữ số; các đơn vị phụ thuộc được thành lập theo quy định của pháp luật của người nộp thuế nêu trên nếu phát sinh nghĩa vụ thuế và trực tiếp khai thuế, nộp thuế được cấp mã số thuế 13 chữ số.",
+                                    "Điểm d": "Nhà thầu nước ngoài, nhà thầu phụ nước ngoài theo quy định tại Điểm đ Khoản 2 Điều 4 Thông tư này đăng ký nộp thuế nhà thầu trực tiếp với cơ quan thuế thì được cấp mã số thuế 10 chữ số theo từng hợp đồng. Trường hợp nhà thầu nước ngoài liên danh với các tổ chức kinh tế Việt Nam để tiến hành kinh doanh tại Việt Nam trên cơ sở hợp đồng thầu và các bên tham gia liên danh thành lập ra Ban Điều hành liên danh, Ban Điều hành liên danh thực hiện hạch toán kế toán, có tài khoản tại ngân hàng, chịu trách nhiệm phát hành hóa đơn; hoặc tổ chức kinh tế tại Việt Nam tham gia liên danh chịu trách nhiệm hạch toán chung và chia lợi nhuận cho các bên tham gia liên danh thì được cấp mã số thuế 10 chữ số để kê khai, nộp thuế cho hợp đồng thầu. Trường hợp nhà thầu nước ngoài, nhà thầu phụ nước ngoài có văn phòng tại Việt Nam đã được bên Việt Nam kê khai, khấu trừ nộp thuế thay về thuế nhà thầu thì nhà thầu nước ngoài, nhà thầu phụ nước ngoài được cấp một mã số thuế 10 chữ số để kê khai tất cả các nghĩa vụ thuế khác (trừ thuế nhà thầu) tại Việt Nam và cung cấp mã số thuế cho bên Việt Nam.",
+                                    "Điểm đ": "Nhà cung cấp ở nước ngoài theo quy định tại Điểm e Khoản 2 Điều 4 Thông tư này chưa có mã số thuế tại Việt Nam khi đăng ký thuế trực tiếp với cơ quan thuế được cấp mã số thuế 10 chữ số. Nhà cung cấp ở nước ngoài sử dụng mã số thuế đã được cấp để trực tiếp kê khai, nộp thuế hoặc cung cấp mã số thuế cho tổ chức, cá nhân tại Việt Nam được nhà cung cấp ở nước ngoài ủy quyền hoặc cung cấp cho ngân hàng thương mại, tổ chức cung ứng dịch vụ trung gian thanh toán để thực hiện khấu trừ, nộp thay nghĩa vụ thuế và kê khai vào Bảng kê về khấu trừ thuế của nhà cung cấp ở nước ngoài tại Việt Nam.",
+                                    "Điểm e": "Tổ chức, cá nhân khấu trừ, nộp thay theo quy định tại Điểm g Khoản 2 Điều 4 Thông tư này được cấp mã số thuế 10 chữ số (sau đây gọi là mã số thuế nộp thay) để kê khai, nộp thuế thay cho nhà thầu nước ngoài, nhà thầu phụ nước ngoài, nhà cung cấp ở nước ngoài, tổ chức và cá nhân có hợp đồng hoặc văn bản hợp tác kinh doanh. Nhà thầu nước ngoài, nhà thầu phụ nước ngoài theo quy định tại Điểm đ Khoản 2 Điều 4 Thông tư này được bên Việt Nam kê khai, nộp thay thuế nhà thầu thì được cấp mã số thuế 13 số theo mã số thuế nộp thay của bên Việt Nam để thực hiện xác nhận hoàn thành nghĩa vụ thuế nhà thầu tại Việt Nam. Khi người nộp thuế thay đổi thông tin đăng ký thuế, tạm ngừng hoạt động, kinh doanh hoặc tiếp tục hoạt động, kinh doanh trước thời hạn, chấm dứt hiệu lực mã số thuế và khôi phục mã số thuế theo quy định đối với mã số thuế của người nộp thuế thì mã số thuế nộp thay được cơ quan thuế cập nhật tương ứng theo thông tin, trạng thái mã số thuế của người nộp thuế. Người nộp thuế không phải nộp hồ sơ theo quy định tại Chương II Thông tư này đối với mã số thuế nộp thay.",
+                                    "Điểm g": "Người điều hành, công ty điều hành chung, doanh nghiệp liên doanh, tổ chức được Chính phủ Việt Nam giao nhiệm vụ tiếp nhận phần lãi dầu, khí được chia của Việt Nam thuộc các mỏ dầu khí tại vùng chồng lấn theo quy định tại Điểm h Khoản 2 Điều 4 Thông tư này được cấp mã số thuế 10 chữ số theo từng hợp đồng dầu khí hoặc văn bản thỏa thuận hoặc giấy tờ tương đương khác. Nhà thầu, nhà đầu tư tham gia hợp đồng dầu khí được cấp mã số thuế 13 chữ số theo mã số thuế 10 số của từng hợp đồng dầu khí để thực hiện nghĩa vụ thuế riêng theo hợp đồng dầu khí (bao gồm cả thuế thu nhập doanh nghiệp đối với thu nhập từ chuyển nhượng quyền lợi tham gia hợp đồng dầu khí). Công ty mẹ - Tập đoàn Dầu khí Quốc gia Việt Nam đại diện nước chủ nhà nhận phần lãi được chia từ các hợp đồng dầu khí được cấp mã số thuế 13 chữ số theo mã số thuế 10 số của từng hợp đồng dầu khí để kê khai, nộp thuế đối với phần lãi được chia theo từng hợp đồng dầu khí.",
+                                    "Điểm h": " Người nộp thuế là hộ gia đình, hộ kinh doanh, cá nhân kinh doanh và cá nhân khác theo quy định tại Điểm i, k, l, n Khoản 2 Điều 4 Thông tư này được cấp mã số thuế 10 chữ số cho người đại diện hộ gia đình, người đại diện hộ kinh doanh, cá nhân và cấp mã số thuế 13 chữ số cho các địa điểm kinh doanh của hộ kinh doanh, cá nhân kinh doanh",
+                                    "Điểm i": "Tổ chức, cá nhân theo quy định tại Điểm m Khoản 2 Điều 4 Thông tư này có một hoặc nhiều hợp đồng ủy nhiệm thu với một cơ quan thuế thì được cấp một mã số thuế nộp thay để nộp khoản tiền đã thu của người nộp thuế vào ngân sách nhà nước."
+                                }
+                            }
+                        }
+                    },
+                    "Điều 6": {
+                        "Tên": "Tiếp nhận hồ sơ đăng ký thuế",
+                        "Khoản": {
+                            "Khoản 1": {
+                                "Tên": "Hồ sơ của người nộp thuế",
+                                "Chi tiết": "Hồ sơ đăng ký thuế gồm hồ sơ đăng ký thuế lần đầu; hồ sơ thay đổi thông tin đăng ký thuế; thông báo tạm ngừng hoạt động, kinh doanh hoặc tiếp tục hoạt động sau tạm ngừng hoạt động, kinh doanh trước thời hạn; hồ sơ chấm dứt hiệu lực mã số thuế; hồ sơ khôi phục mã số thuế được tiếp nhận theo quy định tại Khoản 2, Khoản 3 Điều 41 Luật Quản lý thuế."
+                            },
+                            "Khoản 2": {
+                                "Tên": "Tiếp nhận hồ sơ của người nộp thuế",
+                                "Điểm": {
+                                    "Điểm a": {
+                                        "Tên": " Đối với hồ sơ bằng giấy:",
+                                        "Chi tiết": "Công chức thuế tiếp nhận và đóng dấu tiếp nhận vào hồ sơ đăng ký thuế, ghi rõ ngày nhận hồ sơ, số lượng tài liệu theo bảng kê danh mục hồ sơ đối với trường hợp hồ sơ đăng ký thuế nộp trực tiếp tại cơ quan thuế. Công chức thuế viết phiếu hẹn ngày trả kết quả đối với hồ sơ thuộc diện cơ quan thuế phải trả kết quả cho người nộp thuế, thời hạn xử lý hồ sơ đối với từng loại hồ sơ đã tiếp nhận. Trường hợp hồ sơ đăng ký thuế gửi bằng đường bưu chính, công chức thuế đóng dấu tiếp nhận, ghi ngày nhận hồ sơ vào hồ sơ và ghi sổ văn thư của cơ quan thuế. Công chức thuế kiểm tra hồ sơ đăng ký thuế. Trường hợp hồ sơ không đầy đủ cần phải giải trình, bổ sung thông tin, tài liệu, cơ quan thuế thông báo cho người nộp thuế theo mẫu số 01/TB-BSTT-NNT tại Phụ lục II ban hành kèm theo Nghị định số 126/2020/NĐ-CP ngày 19/10/2020 của Chính phủ trong thời hạn 02 (hai) ngày làm việc kể từ ngày tiếp nhận hồ sơ."
+                                    },
+                                    "Điểm b": "Đối với hồ sơ đăng ký thuế điện tử: Việc tiếp nhận hồ sơ được thực hiện theo quy định của Bộ Tài chính về giao dịch điện tử trong lĩnh vực thuế."
+                                }
+                            },
+                            "Khoản 3": {
+                                "Tên": "Tiếp nhận quyết định, văn bản hoặc giấy tờ khác của cơ quan nhà nước có thẩm quyền",
+                                "Điểm": {
+                                    "Điểm a": {
+                                        "Tên": "Đối với quyết định, văn bản hoặc giấy tờ khác bằng giấy:",
+                                        "Chi tiết": "Công chức thuế tiếp nhận và đóng dấu tiếp nhận vào quyết định, văn bản hoặc giấy tờ khác của cơ quan nhà nước có thẩm quyền, ghi ngày nhận vào quyết định, văn bản hoặc giấy tờ khác đã tiếp nhận. Trường hợp quyết định, văn bản hoặc giấy tờ khác gửi bằng đường bưu chính, công chức thuế đóng dấu tiếp nhận, ghi ngày nhận vào quyết định, văn bản hoặc giấy tờ khác đã tiếp nhận và ghi sổ văn thư của cơ quan thuế. b) Đối với quyết định, văn bản hoặc giấy tờ khác bằng điện tử: Việc tiếp nhận quyết định, văn bản hoặc giấy tờ khác của cơ quan nhà nước có thẩm quyền bằng điện tử được thực hiện theo quy định về giao dịch điện tử trong lĩnh vực tài chính, thuế."
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "Chương 2": {
+                "Tên": "Tổ chức thực hiện",
+                "Điều": {
+                    "Điều 23": {
+                        "Tên": "Hiệu lực thi hành",
+                        "Khoản": {
+                            "Khoản 1": "Thông tư này có hiệu lực thi hành kể từ ngày 17 tháng 01 năm 2021.",
+                            "Khoản 2": "Thông tư này thay thế Thông tư số 95/2016/TT-BTC ngày 28/6/2016 của Bộ Tài chính hướng dẫn về đăng ký thuế; Điều 9 Thông tư số 156/2013/TT-BTC ngày 06/11/2013 của Bộ Tài chính hướng dẫn thi hành một số điều của Luật Quản lý thuế; Luật sửa đổi, bổ sung một số điều của Luật Quản lý thuế và Nghị định số 83/2013/NĐ-CP ngày 22/7/2013 của Chính phủ.",
+                            "Khoản 3": "Trường hợp các văn bản đã dẫn chiếu tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo văn bản mới được sửa đổi, bổ sung hoặc thay thế đó."
+                        }
+                    },
+                    "Điều 24": {
+                        "Tên": "Điều khoản chuyển tiếp",
+                        "Khoản": {
+                            "Khoản 1": "Người nộp thuế đã được cấp mã số thuế trước ngày Thông tư này có hiệu lực thi hành thì vẫn được tiếp tục sử dụng mã số thuế đã được cấp.",
+                            "Khoản 2": "Các hồ sơ đăng ký thuế, thay đổi thông tin đăng ký thuế, chấm dứt hiệu lực mã số thuế, khôi phục mã số thuế đã nộp đến cơ quan thuế trước ngày Thông tư này có hiệu lực thi hành thì cơ quan thuế tiếp tục xử lý theo quy định của pháp luật về quản lý thuế tại thời điểm nộp hồ sơ."
+                        }
+                    },
+                    "Điều 25": {
+                        "Tên": "Trách nhiệm thi hành",
+                        "Khoản": {
+                            "Khoản 1": "Tổng cục Thuế chịu trách nhiệm tổ chức thực hiện hướng dẫn cơ quan thuế các cấp trong việc đăng ký thuế, cấp mã số thuế, cấp Giấy chứng nhận đăng ký thuế và quản lý sử dụng mã số thuế.",
+                            "Khoản 2": "Cơ quan thuế các cấp có trách nhiệm phổ biến, hướng dẫn người nộp thuế, tổ chức, cá nhân có liên quan thực hiện theo nội dung quy định tại Thông tư này.",
+                            "Khoản 3": "Người nộp thuế, tổ chức, cá nhân có liên quan thuộc đối tượng áp dụng của Thông tư này thực hiện đầy đủ các hướng dẫn tại Thông tư này. Trong quá trình triển khai thực hiện nếu có vướng mắc, đề nghị tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu giải quyết./."
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
